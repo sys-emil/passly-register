@@ -2,7 +2,8 @@
 
 Dieses Repo beobachtet das öffentliche Register hinter **Passly Proof**
 ([getpassly.de/proof](https://getpassly.de/proof)). Passly schreibt jedes Ticket
-und jeden Zustandswechsel (ausgestellt, weitergegeben, eingelassen, widerrufen)
+und jeden Zustandswechsel (ausgestellt, weitergegeben, eingelassen, Einlass
+zurückgenommen, widerrufen)
 als Eintrag in ein nur wachsendes Register und unterschreibt regelmäßig dessen
 Stand. Dieses Repo hält jeden Stand fest, damit eine nachträgliche Änderung
 der Geschichte auffällt.
